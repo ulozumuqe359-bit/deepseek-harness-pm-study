@@ -1,0 +1,9 @@
+# 忽略敏感密钥、本地配置与系统垃圾文件
+.env
+.env.*
+*.key
+.credentials.yaml
+.dsh/
+node_modules/
+.DS_Store
+Thumbs.db
