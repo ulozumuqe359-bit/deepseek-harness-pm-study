@@ -17,7 +17,7 @@ DeepSeek Harness 是少数将完整工业级架构开源的 Agent 系统，核�
 | 模块 | 状态 | 内容说明 |
 |---|---|---|
 | [`notes/01-day1-setup-and-first-run.md`](./notes/01-day1-setup-and-first-run.md) | ✅ 已完成 | Day 1：0 基础本地环境搭建、首次任务实测与初体验观察 |
-| `notes/02-agent-loop-and-tools.md` | ⏳ 进行中 | 核心拆解 1：Agent 主循环与工具调用机制 |
+| [`notes/02-agent-loop-and-tools.md`](./notes/02-agent-loop-and-tools.md) | ✅ 已完成 | 核心拆解 1：Agent 主循环与工具执行 5 道安检管道 |
 | `notes/03-cordis-plugin-architecture.md` | ⏳ 待开始 | 核心拆解 2：Cordis「万物皆插件」与 MCP / Skill 分工 |
 | `notes/04-context-and-prefix-cache.md` | ⏳ 待开始 | 核心拆解 3：上下文管理、压缩策略与 Prefix Cache 省钱机制 |
 | `notes/05-multi-agent-and-safety.md` | ⏳ 待开始 | 核心拆解 4：多 Agent 协作、后台任务与安全权限护栏 |
